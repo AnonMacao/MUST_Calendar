@@ -269,6 +269,16 @@ def run(configuration: Configuration) -> Path:
         output_dir,
         frozenset(frozen_terms),
     )
+    semester_exporter = UnifiedCalendarExporter("semesters", output_dir=output_dir)
+    for term_code in configuration.term_codes:
+        events = snapshots.get(term_code, [])
+        semester_exporter.export(
+            events,
+            trigger_minutes=configuration.alert_minutes,
+            generated_at=max(event.end for event in events) if term_code in frozen_terms else None,
+            output_path=output_dir / "semesters" / f"{term_code}.ics",
+            calendar_name=f"MUST 課表 {term_code}",
+        )
     save_term_snapshots(snapshot_path, snapshots)
     print(f"Success: calendars created in {output_path}")
     return output_path
