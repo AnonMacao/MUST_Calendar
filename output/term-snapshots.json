@@ -1,0 +1,1556 @@
+{
+  "2609": [
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-09-03T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000859",
+      "start": "2026-09-03T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-09-10T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000860",
+      "start": "2026-09-10T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-09-17T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000861",
+      "start": "2026-09-17T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-09-24T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000862",
+      "start": "2026-09-24T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-10-08T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000863",
+      "start": "2026-10-08T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-10-15T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000864",
+      "start": "2026-10-15T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-10-22T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000865",
+      "start": "2026-10-22T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-10-29T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000866",
+      "start": "2026-10-29T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-11-05T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000867",
+      "start": "2026-11-05T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-11-12T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000868",
+      "start": "2026-11-12T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-11-19T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000869",
+      "start": "2026-11-19T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-11-26T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000870",
+      "start": "2026-11-26T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-12-03T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000871",
+      "start": "2026-12-03T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-12-10T21:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2000872",
+      "start": "2026-12-10T18:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-09-07T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066057",
+      "start": "2026-09-07T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-09-14T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066058",
+      "start": "2026-09-14T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-09-21T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066059",
+      "start": "2026-09-21T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-10-05T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066060",
+      "start": "2026-10-05T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-10-12T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066061",
+      "start": "2026-10-12T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-10-26T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066062",
+      "start": "2026-10-26T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-11-09T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066063",
+      "start": "2026-11-09T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-11-16T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066064",
+      "start": "2026-11-16T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-11-23T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066065",
+      "start": "2026-11-23T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-12-07T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066067",
+      "start": "2026-12-07T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-12-14T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066068",
+      "start": "2026-12-14T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-09-03T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066164",
+      "start": "2026-09-03T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-09-10T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066165",
+      "start": "2026-09-10T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-09-17T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066166",
+      "start": "2026-09-17T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-09-24T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066167",
+      "start": "2026-09-24T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-10-08T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066168",
+      "start": "2026-10-08T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-10-15T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066169",
+      "start": "2026-10-15T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-10-29T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066171",
+      "start": "2026-10-29T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-11-05T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066172",
+      "start": "2026-11-05T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-11-12T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066173",
+      "start": "2026-11-12T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-11-19T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066174",
+      "start": "2026-11-19T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-11-26T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066175",
+      "start": "2026-11-26T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-12-03T15:20:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2066176",
+      "start": "2026-12-03T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-01T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078374",
+      "start": "2026-09-01T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-08T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078375",
+      "start": "2026-09-08T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-15T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078376",
+      "start": "2026-09-15T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-22T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078377",
+      "start": "2026-09-22T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-29T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078378",
+      "start": "2026-09-29T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-06T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078379",
+      "start": "2026-10-06T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-13T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078380",
+      "start": "2026-10-13T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-20T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078381",
+      "start": "2026-10-20T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-27T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078382",
+      "start": "2026-10-27T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-03T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078383",
+      "start": "2026-11-03T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-10T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078384",
+      "start": "2026-11-10T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-17T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078385",
+      "start": "2026-11-17T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-24T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078386",
+      "start": "2026-11-24T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-12-01T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078387",
+      "start": "2026-12-01T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-02T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078388",
+      "start": "2026-09-02T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-09T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078389",
+      "start": "2026-09-09T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-16T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078390",
+      "start": "2026-09-16T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-23T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078391",
+      "start": "2026-09-23T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-09-30T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078392",
+      "start": "2026-09-30T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-07T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078393",
+      "start": "2026-10-07T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-14T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078394",
+      "start": "2026-10-14T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-21T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078395",
+      "start": "2026-10-21T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-28T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078396",
+      "start": "2026-10-28T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-04T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078397",
+      "start": "2026-11-04T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-18T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078399",
+      "start": "2026-11-18T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-25T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078400",
+      "start": "2026-11-25T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-12-02T21:50:00+08:00",
+      "location": "課室 C304",
+      "source": "class-timetable",
+      "source_id": "2609:2078401",
+      "start": "2026-12-02T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-10-24T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2080540",
+      "start": "2026-10-24T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-10-10T11:50:00+08:00",
+      "location": "課室 O502",
+      "source": "class-timetable",
+      "source_id": "2609:2080693",
+      "start": "2026-10-10T09:00:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-12-16T15:20:00+08:00",
+      "location": "課室 O502",
+      "source": "class-timetable",
+      "source_id": "2609:2081027",
+      "start": "2026-12-16T12:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-12-15T18:30:00+08:00",
+      "location": "課室 O302",
+      "source": "class-timetable",
+      "source_id": "2609:2121513",
+      "start": "2026-12-15T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-09-07T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157889",
+      "start": "2026-09-07T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-09-14T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157890",
+      "start": "2026-09-14T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-09-21T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157891",
+      "start": "2026-09-21T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-10-05T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157892",
+      "start": "2026-10-05T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-10-12T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157893",
+      "start": "2026-10-12T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-10-26T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157894",
+      "start": "2026-10-26T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-11-09T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157895",
+      "start": "2026-11-09T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-11-16T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157896",
+      "start": "2026-11-16T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-11-23T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157897",
+      "start": "2026-11-23T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-11-30T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157898",
+      "start": "2026-11-30T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-12-07T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157899",
+      "start": "2026-12-07T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-12-14T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157900",
+      "start": "2026-12-14T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-10-24T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157905",
+      "start": "2026-10-24T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1902",
+      "description": "教師姓名: 張素",
+      "end": "2026-12-16T11:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2157907",
+      "start": "2026-12-16T08:50:00+08:00",
+      "summary": "商務統計學"
+    },
+    {
+      "course_code": "BAE1903",
+      "description": "教師姓名: 簡朴",
+      "end": "2026-10-25T18:20:00+08:00",
+      "location": "課室 O302",
+      "source": "class-timetable",
+      "source_id": "2609:2165471",
+      "start": "2026-10-25T15:30:00+08:00",
+      "summary": "會計學原理"
+    },
+    {
+      "course_code": "GSDS001",
+      "description": "教師姓名: 藍小然",
+      "end": "2026-11-29T18:20:00+08:00",
+      "location": "課室 N321",
+      "source": "class-timetable",
+      "source_id": "2609:2168486",
+      "start": "2026-11-29T15:30:00+08:00",
+      "summary": "演講與辯論技巧"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-10-11T12:50:00+08:00",
+      "location": "課室 N218",
+      "source": "class-timetable",
+      "source_id": "2609:2170742",
+      "start": "2026-10-11T10:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-11-11T21:50:00+08:00",
+      "location": "課室 N220",
+      "source": "class-timetable",
+      "source_id": "2609:2172019",
+      "start": "2026-11-11T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    },
+    {
+      "course_code": "BAE07",
+      "description": "教師姓名: 張靜華",
+      "end": "2026-12-16T18:30:00+08:00",
+      "location": "課室 O412",
+      "source": "class-timetable",
+      "source_id": "2609:2198453",
+      "start": "2026-12-16T15:30:00+08:00",
+      "summary": "微觀經濟學II"
+    },
+    {
+      "course_code": "BFP19001",
+      "description": "教師姓名: 國墨",
+      "end": "2026-12-09T21:50:00+08:00",
+      "location": "課室 O501",
+      "source": "class-timetable",
+      "source_id": "2609:2265160",
+      "start": "2026-12-09T19:00:00+08:00",
+      "summary": "基礎葡萄牙語I"
+    }
+  ],
+  "2702": [
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 盧曉平",
+      "end": "2027-01-19T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181099",
+      "start": "2027-01-19T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 王飛躍",
+      "end": "2027-01-26T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181101",
+      "start": "2027-01-26T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 王文敏",
+      "end": "2027-02-16T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181102",
+      "start": "2027-02-16T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 廖斯",
+      "end": "2027-02-23T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181103",
+      "start": "2027-02-23T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 易在成",
+      "end": "2027-03-02T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181106",
+      "start": "2027-03-02T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 陳歡勇",
+      "end": "2027-03-09T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181108",
+      "start": "2027-03-09T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 陳歡勇",
+      "end": "2027-03-16T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181110",
+      "start": "2027-03-16T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 胡波",
+      "end": "2027-03-23T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181112",
+      "start": "2027-03-23T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 李佳琪",
+      "end": "2027-03-30T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181113",
+      "start": "2027-03-30T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 蒙梓棋",
+      "end": "2027-04-06T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181115",
+      "start": "2027-04-06T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 韓守裕",
+      "end": "2027-04-13T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181117",
+      "start": "2027-04-13T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: GIANNAKIS, IRAKLIS",
+      "end": "2027-04-27T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181123",
+      "start": "2027-04-27T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 董雅紅",
+      "end": "2027-05-04T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181124",
+      "start": "2027-05-04T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 林鋮",
+      "end": "2027-05-11T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2181126",
+      "start": "2027-05-11T12:30:00+08:00",
+      "summary": "資訊科技"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 朱力",
+      "end": "2027-03-02T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205423",
+      "start": "2027-03-02T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 朱力",
+      "end": "2027-03-09T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205424",
+      "start": "2027-03-09T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 朱力",
+      "end": "2027-03-04T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205425",
+      "start": "2027-03-04T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 朱力",
+      "end": "2027-03-11T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205426",
+      "start": "2027-03-11T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 杨渝东",
+      "end": "2027-03-16T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205427",
+      "start": "2027-03-16T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 杨渝东",
+      "end": "2027-03-23T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205428",
+      "start": "2027-03-23T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 杨渝东",
+      "end": "2027-03-18T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205429",
+      "start": "2027-03-18T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "GSH009",
+      "description": "教師姓名: 杨渝东",
+      "end": "2027-03-25T22:00:00+08:00",
+      "location": "階梯課室 N212",
+      "source": "class-timetable",
+      "source_id": "2702:2205430",
+      "start": "2027-03-25T18:30:00+08:00",
+      "summary": "社會學"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-01-13T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227889",
+      "start": "2027-01-13T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-01-20T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227890",
+      "start": "2027-01-20T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-01-27T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227891",
+      "start": "2027-01-27T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-02-17T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227892",
+      "start": "2027-02-17T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-02-24T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227893",
+      "start": "2027-02-24T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-03-03T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227894",
+      "start": "2027-03-03T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-03-10T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227895",
+      "start": "2027-03-10T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-03-17T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227896",
+      "start": "2027-03-17T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-03-24T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227897",
+      "start": "2027-03-24T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-03-31T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227898",
+      "start": "2027-03-31T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-04-07T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227899",
+      "start": "2027-04-07T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-04-14T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227900",
+      "start": "2027-04-14T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-04-21T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227901",
+      "start": "2027-04-21T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-04-28T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227902",
+      "start": "2027-04-28T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE09",
+      "description": "教師姓名: 譚戈平",
+      "end": "2027-05-05T11:50:00+08:00",
+      "location": "課室 O804",
+      "source": "class-timetable",
+      "source_id": "2702:2227903",
+      "start": "2027-05-05T09:00:00+08:00",
+      "summary": "宏觀經濟學II"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-01-13T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227948",
+      "start": "2027-01-13T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-01-20T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227949",
+      "start": "2027-01-20T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-01-27T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227950",
+      "start": "2027-01-27T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-02-17T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227951",
+      "start": "2027-02-17T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-02-24T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227952",
+      "start": "2027-02-24T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-03-03T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227953",
+      "start": "2027-03-03T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-03-10T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227954",
+      "start": "2027-03-10T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-03-17T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227955",
+      "start": "2027-03-17T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-03-24T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227956",
+      "start": "2027-03-24T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-03-31T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227957",
+      "start": "2027-03-31T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-04-07T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227958",
+      "start": "2027-04-07T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-04-14T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227959",
+      "start": "2027-04-14T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-04-21T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227960",
+      "start": "2027-04-21T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-04-28T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227961",
+      "start": "2027-04-28T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE1904",
+      "description": "教師姓名: 楊泱",
+      "end": "2027-05-05T18:20:00+08:00",
+      "location": "課室 O802",
+      "source": "class-timetable",
+      "source_id": "2702:2227962",
+      "start": "2027-05-05T15:30:00+08:00",
+      "summary": "金融學原理"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-01-15T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230516",
+      "start": "2027-01-15T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-01-22T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230517",
+      "start": "2027-01-22T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-01-29T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230518",
+      "start": "2027-01-29T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-02-19T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230519",
+      "start": "2027-02-19T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-02-26T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230520",
+      "start": "2027-02-26T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-03-05T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230521",
+      "start": "2027-03-05T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-03-12T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230522",
+      "start": "2027-03-12T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-03-19T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230523",
+      "start": "2027-03-19T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-04-02T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230524",
+      "start": "2027-04-02T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-04-09T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230525",
+      "start": "2027-04-09T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-04-16T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230526",
+      "start": "2027-04-16T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-04-23T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230527",
+      "start": "2027-04-23T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-04-30T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230528",
+      "start": "2027-04-30T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "BAE10",
+      "description": "教師姓名: 王佳",
+      "end": "2027-05-07T18:30:00+08:00",
+      "location": "金融科技實訓室 O807",
+      "source": "class-timetable",
+      "source_id": "2702:2230529",
+      "start": "2027-05-07T15:30:00+08:00",
+      "summary": "計量經濟學I"
+    },
+    {
+      "course_code": "GIT001",
+      "description": "教師姓名: 王雪靜",
+      "end": "2027-04-20T14:20:00+08:00",
+      "location": "D座禮堂 D001",
+      "source": "class-timetable",
+      "source_id": "2702:2258039",
+      "start": "2027-04-20T12:30:00+08:00",
+      "summary": "資訊科技"
+    }
+  ]
+}
